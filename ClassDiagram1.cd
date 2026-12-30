@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="odev.Sinav">
+    <Position X="1.5" Y="1" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAQAAAAAAAAAACAAAAAAAAAAAAAAAAAQAA=</HashCode>
+      <FileName>Sinav.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="odev.Soru">
+    <Position X="10.5" Y="2" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAEAAgAAAAAAAAAAAAAAAgAAAAA=</HashCode>
+      <FileName>Soru.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="odev.ZamanliSinav">
+    <Position X="1.5" Y="3.5" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAABAAAAAQAAAAAQAAAAAAAAAAAAIAAAAAAAAAQAA=</HashCode>
+      <FileName>ZamanliSinav.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="odev.CoktanSecmeliSoru">
+    <Position X="6" Y="1.75" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAAAAAAAAEAAEAAgAAAAAAAAAAAAAAAAAAEAA=</HashCode>
+      <FileName>CoktanSecmeliSoru.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
